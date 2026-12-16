@@ -121,3 +121,9 @@ Label / Element  ──►  PixelDisplay (dirty tracking, 8-px bands)
                               ▼
                       PixelStrip.uart  ──►  WS2812 chain
 ```
+
+## Todo:
+
+- Adjust terminology (such as row/column major etc) to match [this](https://learn.adafruit.com/adafruit-neopixel-uberguide/neomatrix-library)
+- Get training clock project underway
+
